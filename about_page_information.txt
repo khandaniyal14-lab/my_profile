@@ -1,0 +1,102 @@
+About Me
+
+Building Production-Ready AI Systems That Create Business Impact
+
+I'm Daniyal Khan, an AI Fullstack Engineer with 2+ years of experience developing intelligent software powered by Large Language Models, Computer Vision, workflow automation, and modern cloud technologies. My passion is transforming complex AI capabilities into reliable, scalable products that solve real-world business challenges.
+
+Key stats:
+- 2+ Years Building AI Products
+- 10+ Production AI Projects
+- 50% Workflow Efficiency Gains
+- Global Clients Across UK, US & MENA
+
+Professional Profile
+
+I am an AI Fullstack Engineer based in Pakistan, currently completing a Bachelor's degree in Artificial Intelligence while working full-time designing and delivering production AI solutions. Over the past two years, I have developed intelligent software ranging from Computer Vision systems and Retrieval-Augmented Generation (RAG) applications to enterprise workflow automation platforms and multi-tenant SaaS products.
+
+My expertise spans the complete software lifecycle—from backend architecture with FastAPI and PostgreSQL to responsive React frontends, cloud deployment with Docker, and advanced AI integration using LangChain, LangGraph, vector search, embeddings, and modern LLM APIs. I enjoy building systems that are not only technically impressive but also deliver measurable business value.
+
+Throughout my career I have collaborated with startups and international clients across manufacturing, CRM, recruitment, productivity, and e-commerce sectors. My work focuses on reducing manual effort, improving operational efficiency, and helping organizations adopt AI with confidence through scalable, maintainable software.
+
+Beyond development, I continuously explore emerging AI technologies including autonomous agents, reasoning models, multimodal AI, and workflow orchestration. I believe the future belongs to engineers who can combine deep technical expertise with strong product thinking and practical problem-solving.
+
+Career Goals
+1. Build AI products that positively impact millions of users worldwide.
+2. Become a leading AI Fullstack Engineer specializing in Agentic AI systems.
+3. Design autonomous workflow automation platforms for enterprise businesses.
+4. Contribute to open-source AI frameworks and developer tools.
+5. Work alongside world-class engineering teams solving challenging real-world problems.
+6. Continue advancing expertise in LLMs, Computer Vision, distributed systems, and AI infrastructure.
+
+Currently Focusing On
+- Agentic AI
+- LangGraph
+- LLMs
+- Computer Vision
+- FastAPI
+- React
+- Docker
+- Workflow Automation
+
+Technical Expertise
+Core competencies extracted from the page include:
+- AI/ML
+- Fullstack
+- Backend
+- Frontend
+- DevOps
+- Automation
+- Data / Search
+
+Professional Experience
+
+1) TechnoHub AI
+Dates: June 2024 — June 2026
+Location: Haripur / Remote
+Role: AI Automation & Fullstack Engineer
+
+Designing and delivering production-ready AI software for startups and enterprise clients. Responsible for backend architecture, LLM integration, workflow automation, deployment strategy, and scalable full-stack development.
+
+Key responsibilities and achievements:
+- Architected and shipped AI copilots using FastAPI, Gemini API, REST architectures, and modern LLM workflows.
+- Built multi-tenant SaaS platforms with authentication, RBAC, subscription management, and production deployment.
+- Integrated n8n, Twilio, and third-party APIs to automate messaging, notifications, and business workflows.
+- Designed scalable backend architectures supporting production AI systems for international clients.
+- Developed intelligent automation pipelines reducing client response times by up to 40%.
+- Led deployment strategy using Docker, Render, PostgreSQL, and cloud infrastructure.
+
+Tech stack:
+- FastAPI
+- React
+- Gemini API
+- Docker
+- PostgreSQL
+- Redis
+- n8n
+- Twilio
+- LangChain
+
+2) Freelance
+Dates: March 2023 — March 2024
+Location: Remote
+Role: AI Automation Developer
+
+Delivered AI-powered software solutions for businesses in e-commerce, CRM, manufacturing, and productivity domains, helping clients automate operations and leverage AI for business growth.
+
+Key responsibilities and achievements:
+- Developed Retrieval-Augmented Generation (RAG) chatbots with semantic document search.
+- Created reusable Python libraries for LLM integration and API orchestration.
+- Built intelligent workflow automation systems connecting multiple business platforms.
+- Automated reporting and data processing pipelines reducing manual effort by up to 50%.
+- Delivered production-ready AI applications while maintaining a 100% on-time delivery record.
+- Worked directly with international clients to design scalable AI solutions tailored to business needs.
+
+Tech stack:
+- Python
+- Flask
+- FastAPI
+- LangChain
+- FAISS
+- React
+- REST APIs
+- Automation

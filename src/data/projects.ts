@@ -109,7 +109,6 @@ export const projects: Project[] = [
 
     architectureImage: "/HR_Assitant/01_system_architecture.png",
   },
-
   {
     id: "2",
     slug: "ai-trade-intelligence-platform",
@@ -216,6 +215,117 @@ export const projects: Project[] = [
 
   {
     id: "3",
+    slug: "productix",
+    featured: true,
+
+    title: "Productix – AI-Powered Productivity Management Platform",
+
+    shortDescription:
+      "A multi-tenant productivity management platform that enables organizations to manage production workflows, track operational performance, calculate productivity metrics, and generate AI-driven insights through analytics, reporting, and conversational AI.",
+
+    longDescription:
+      "Productix is a full-stack, multi-tenant productivity management platform built for manufacturing and production-oriented organizations. The platform enables organizations to manage products, production batches, shift operations, and workforce productivity from a centralized dashboard. Organization administrators can configure products with dynamic input and output fields, create production batches, and assign operational workflows, while staff record shift-level production data that feeds real-time productivity calculations and analytics. AI capabilities are integrated throughout the platform, allowing users to analyze production performance, identify inefficiencies, generate intelligent recommendations, create structured management reports, and interact with organizational data through a conversational AI assistant. The platform follows a modular FastAPI architecture with role-based access control, PostgreSQL for tenant-isolated data storage, and a modern React frontend that provides interactive dashboards, visual analytics, and enterprise-grade management tools.",
+
+    technologies: [
+      "Python",
+      "FastAPI",
+      "React",
+      "Vite",
+      "JavaScript",
+      "Tailwind CSS",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "Alembic",
+      "JWT Authentication",
+      "Google Gemini AI",
+      "FAISS",
+      "Pandas",
+      "NumPy",
+      "Plotly",
+      "Axios",
+    ],
+
+    coverImage: "/Productix/Home.png",
+
+    demoVideo: "",
+
+    screenshots: [
+      "/Productix/Home.png",
+      "/Productix/Dashboard.png",
+      "/Productix/products.png",
+      "/Productix/batch.png",
+      "/Productix/shift_entry.png",
+      "/Productix/calculator.png",
+      "/Productix/calculator_output.png",
+      "/Productix/excel_upload.png",
+      "/Productix/AI_batch_analysis.png",
+      "/Productix/batch_insights.png",
+      "/Productix/ai_agent_report.png",
+      "/Productix/rag_chatbot.png",
+    ],
+
+    github: "",
+
+    liveDemo: "",
+
+    features: [
+      "Multi-tenant SaaS architecture supporting multiple organizations with complete data isolation.",
+      "Role-based access control for System Admins, Organization Admins, and Organization Users.",
+      "Dynamic product management with configurable input and output production fields.",
+      "Production batch lifecycle management with historical tracking.",
+      "Shift-level production data recording and operational logging.",
+      "Real-time productivity calculator supporting operational performance analysis.",
+      "AI-powered production analysis with recommendations and productivity insights.",
+      "Conversational AI assistant for querying organizational production data.",
+      "AI-generated operational reports for planning and decision support.",
+      "Interactive dashboards with charts, KPIs, and productivity trends.",
+      "Excel-based bulk data upload for production records.",
+      "RESTful API architecture with secure JWT authentication.",
+    ],
+
+    challenges: [
+      {
+        challenge:
+          "Designing a scalable multi-tenant platform while ensuring complete data isolation between organizations.",
+        solution:
+          "Implemented tenant-aware database relationships, role-based authorization, and organization-scoped API endpoints to securely separate operational data across multiple organizations.",
+      },
+      {
+        challenge:
+          "Building a flexible production management system that supports different manufacturing workflows.",
+        solution:
+          "Designed dynamic product definitions with configurable input and output fields, allowing organizations to customize production tracking without changing the application code.",
+      },
+      {
+        challenge:
+          "Integrating AI capabilities into operational workflows without disrupting existing business processes.",
+        solution:
+          "Developed dedicated AI modules for productivity analysis, conversational data exploration, and automated reporting that operate directly on production records and analytical data.",
+      },
+    ],
+
+    lessonsLearned: [
+      "Designing multi-tenant applications requires careful consideration of authorization, data isolation, and scalable database relationships.",
+      "Dynamic data models provide significantly greater flexibility than hardcoded business workflows.",
+      "Combining operational analytics with AI-generated insights creates more valuable business intelligence than traditional dashboards alone.",
+      "Separating API, business logic, analytics, and AI services improves long-term maintainability and extensibility.",
+    ],
+
+    aiWorkflow: [
+      "Production Data → Users record shift entries, material usage, and production outputs.",
+      "Productivity Engine → Calculate operational metrics from batch and shift records.",
+      "AI Analysis → Gemini analyzes production trends, identifies inefficiencies, and generates recommendations.",
+      "AI Reports → Generate structured operational reports for management and planning.",
+      "Conversational AI → Answer business questions using organizational production data and historical analytics.",
+    ],
+
+    architectureImage: "/Productix/architecture.png",
+  },
+
+
+
+  {
+    id: "4",
     slug: "ai-person-monitoring-platform",
     featured: true,
 

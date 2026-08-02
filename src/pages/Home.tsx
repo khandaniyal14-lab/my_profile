@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Link } from "wouter";
-import { ArrowRight, Github, Linkedin, Mail, Sparkles } from "lucide-react";
+import { ArrowRight, ChevronDown, Github, Linkedin, Mail, Sparkles } from "lucide-react";
 import ScrollReveal from "@/components/ScrollReveal";
 import ProjectCard from "@/components/ProjectCard";
 import Timeline from "@/components/Timeline";
@@ -85,6 +85,27 @@ function HeroSection() {
             </Link>
           </motion.div>
 
+          <motion.a
+            href="#about"
+            onClick={(event) => {
+              event.preventDefault();
+              document.getElementById("about")?.scrollIntoView({
+                behavior: "smooth",
+                block: "start",
+              });
+            }}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.6, ease: [0.23, 1, 0.32, 1] }}
+            className="absolute bottom-8 left-1/2 -translate-x-1/2 inline-flex items-center gap-2 rounded-full border border-gold/30 bg-background/50 px-4 py-2.5 backdrop-blur-md text-gold shadow-[0_0_30px_rgba(255,196,116,0.12)] transition-all duration-300 hover:bg-gold/10 hover:border-gold/50 hover:shadow-[0_0_40px_rgba(255,196,116,0.22)]"
+            aria-label="Scroll down to view details"
+          >
+            <span className="text-[11px] font-display tracking-[0.2em] uppercase">
+              Scroll down to view details
+            </span>
+            <ChevronDown size={16} className="animate-bounce" />
+          </motion.a>
+
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -133,7 +154,7 @@ function HeroSection() {
 /* ─── About Section — asymmetric ─── */
 function AboutSection() {
   return (
-    <section className="py-24 lg:py-32">
+    <section id="about" className="py-24 lg:py-32">
       <div className="container">
         <div className="grid lg:grid-cols-5 gap-12 items-start">
           {/* Left: section label + title — takes 2 cols */}

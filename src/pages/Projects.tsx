@@ -3,6 +3,9 @@ import ProjectCard from "@/components/ProjectCard";
 import ScrollReveal from "@/components/ScrollReveal";
 
 export default function Projects() {
+  const featuredProject = projects[0];
+  const supportingProjects = projects.slice(1);
+
   return (
     <div className="min-h-screen">
       {/* Hero — asymmetric */}
@@ -25,35 +28,34 @@ export default function Projects() {
         </div>
       </section>
 
-      {/* Projects Grid — asymmetric 2+1 layout */}
+      {/* Projects Grid — dynamic asymmetric layout */}
       <section className="pb-24">
         <div className="container">
           <div className="space-y-8">
-            {/* Featured project — full width */}
-            {projects[0] && (
+            {featuredProject && (
               <div className="grid lg:grid-cols-5 gap-6">
                 <div className="lg:col-span-3">
-                  <ProjectCard project={projects[0]} index={0} />
+                  <ProjectCard project={featuredProject} index={0} />
                 </div>
-                <div className="lg:col-span-2 flex flex-col gap-6">
-                  {projects[1] && (
-                    <ProjectCard project={projects[1]} index={1} />
-                  )}
-                </div>
+
+                {supportingProjects[0] && (
+                  <div className="lg:col-span-2 flex flex-col gap-6">
+                    <ProjectCard project={supportingProjects[0]} index={1} />
+                  </div>
+                )}
               </div>
             )}
 
-            {/* Third project — offset */}
-            {projects[2] && (
-              <ScrollReveal>
+            {supportingProjects.slice(1).map((project, index) => (
+              <ScrollReveal key={project.id}>
                 <div className="grid lg:grid-cols-5 gap-6">
                   <div className="hidden lg:block lg:col-span-2" />
                   <div className="lg:col-span-3">
-                    <ProjectCard project={projects[2]} index={2} />
+                    <ProjectCard project={project} index={index + 2} />
                   </div>
                 </div>
               </ScrollReveal>
-            )}
+            ))}
           </div>
         </div>
       </section>
